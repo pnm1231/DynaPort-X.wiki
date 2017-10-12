@@ -81,13 +81,13 @@ Following is a list of operators you should use to start building a query.
 
 Click on any part of these queries to jump to its explanation.
 
-* SELECT * FROM table WHERE id=123 AND (type='a' OR type='b') GROUP BY type ORDER BY time DESC LIMIT 10 OFFSET 5
-* SELECT * FROM table WHERE id IN (1,2,5)
-* SELECT * FROM table1,table2 WHERE table1.id=table2.otherId
-* SELECT * FROM table1 LEFT JOIN table2 ON table1.id=table2.otherId
-* INSERT INTO table SET name='My Name'
-* UPDATE table SET name='My Name' WHERE id=123
-* DELETE FROM table WHERE id=123
+* [SELECT](#select) * [FROM](#from) table [WHERE](#where) id=123 AND [(](#where-groups)type='a' [OR](#where-or) type='b') [GROUP BY](#group-by) type [ORDER BY](#order-by) time DESC [LIMIT](#limit) 10 [OFFSET](#offset) 5
+* SELECT * FROM table WHERE id [IN](#where-in) (1,2,5)
+* SELECT * FROM table1,table2 WHERE [table1.id=table2.otherId](#join-columns)
+* SELECT * FROM table1 [LEFT JOIN](#left--right-join) table2 [ON](#left--right-join) table1.id=table2.otherId
+* [INSERT INTO](#insert) table SET name='My Name'
+* [UPDATE](#update) table SET name='My Name' WHERE id=123
+* [DELETE](#delete) FROM table WHERE id=123
 
 ## SELECT
 
