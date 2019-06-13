@@ -6,7 +6,7 @@ Views are never called directly, they must be loaded by a [controller](https://g
 
 Using the example controller you created in the controller page, let's add a view to it.
 
-Creating a view
+## Creating a view
 
 Using your text editor, create a file called `welcome.php`, and put this in it:
 
@@ -21,7 +21,7 @@ Using your text editor, create a file called `welcome.php`, and put this in it:
 </html>
 ```
 
-Then save the file in your views folder which is: 1application/modules/blog/views1.
+Then save the file in your views folder which is: `application/modules/blog/views`.
 
 ## Loading a View
 
